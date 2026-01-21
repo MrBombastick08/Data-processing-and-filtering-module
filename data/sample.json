@@ -1,0 +1,8 @@
+[
+  {"code": "PRD-006", "name": "Webcam HD", "category": "Peripherals", "quantity": 18, "price": 54.99},
+  {"code": "PRD-007", "name": "Ethernet Cable 5m", "category": "Cables", "quantity": 80, "price": 3.20},
+  {"code": "PRD-008", "name": "Portable SSD 1TB", "category": "Storage", "quantity": 12, "price": 119.00},
+  {"code": "PRD-009", "name": "Gaming Headset", "category": "Audio", "quantity": 22, "price": 61.50},
+  {"code": "PRD-010", "name": "USB-C Hub", "category": "Accessories", "quantity": 30, "price": 34.90}
+]
+

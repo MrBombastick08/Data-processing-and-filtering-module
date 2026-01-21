@@ -1,0 +1,30 @@
+[
+  {
+    "code": "PRD-014",
+    "name": "Graphic Tablet",
+    "category": "Peripherals",
+    "quantity": 7,
+    "price": 139.9
+  },
+  {
+    "code": "PRD-005",
+    "name": "Mechanical Keyboard",
+    "category": "Peripherals",
+    "quantity": 10,
+    "price": 79.99
+  },
+  {
+    "code": "PRD-006",
+    "name": "Webcam HD",
+    "category": "Peripherals",
+    "quantity": 18,
+    "price": 54.99
+  },
+  {
+    "code": "PRD-002",
+    "name": "Wireless Mouse",
+    "category": "Peripherals",
+    "quantity": 40,
+    "price": 14.5
+  }
+]

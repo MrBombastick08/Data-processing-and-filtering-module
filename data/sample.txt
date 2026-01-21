@@ -1,0 +1,7 @@
+code|name|category|quantity|price
+PRD-011|Desk Microphone|Audio|14|45.00
+PRD-012|Laptop Backpack|Accessories|9|59.99
+PRD-013|Surge Protector|Electrical|50|19.99
+PRD-014|Graphic Tablet|Peripherals|7|139.90
+PRD-015|Bluetooth Speaker|Audio|28|39.50
+
